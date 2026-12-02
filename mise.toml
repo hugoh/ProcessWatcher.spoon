@@ -18,7 +18,7 @@ uv = "0.13.9"
 "github:owenlamont/ryl" = "0.30.0"
 
 [env]
-HS_MOCK_VERSION = "1.0.0"
+HS_MOCK_VERSION = "1.2.0"
 
 [tasks.docs]
 run = "uvx --from git+https://github.com/hugoh/spoon-tools spoon-generate-docs"
