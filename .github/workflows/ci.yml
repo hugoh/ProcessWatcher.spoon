@@ -32,7 +32,7 @@ on: # yamllint disable-line rule:truthy
 
 jobs:
   check:
-    uses: hugoh/gh-workflows/.github/workflows/hk.yml@7ee65724fff02bdd5be29944405ec80b8bd884f8 # v1.42.0
+    uses: hugoh/gh-workflows/.github/workflows/hk.yml@ceb93b2ed38d0534d90ed8c37d7b3cb5bee2493a # v1.43.0
     permissions:
       contents: read
       packages: read
@@ -45,7 +45,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: hugoh/gh-workflows/setup@7ee65724fff02bdd5be29944405ec80b8bd884f8 # v1.42.0
+      - uses: hugoh/gh-workflows/setup@ceb93b2ed38d0534d90ed8c37d7b3cb5bee2493a # v1.43.0
       - run: mise run test
 
   # The single required status check, and all that release waits on.
@@ -67,7 +67,7 @@ jobs:
       contents: write
       pages: write
       id-token: write
-    uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@e36c263b1550a2d58fd95bfcdb81f72d7b6ceb3f # v2.1.13
+    uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@0b00b02646e45b9b892686f98725d07580c8e712 # v2.1.17
     with:
       spoon_name: ProcessWatcher
       tag: ${{ inputs.tag }}
