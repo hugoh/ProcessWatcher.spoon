@@ -1,5 +1,5 @@
 [tools]
-jactionlint = "2.7.0"
+jactionlint = "2.7.1"
 pinact = "5.0.2"
 biome = "2.6.10"
 ghalint = "1.6.0"
@@ -10,11 +10,11 @@ shellcheck = "0.12.0"
 shfmt = "3.15.0"
 lua = "5.4"
 "aqua:Kampfkarren/selene" = "0.33.0"
-rumdl = "0.3.11"
+rumdl = "0.4.1"
 stylua = "2.6.0"
-tombi = "1.11.4"
+tombi = "1.12.0"
 typos = "1.53.0"
-uv = "0.13.13"
+uv = "0.13.14"
 "github:owenlamont/ryl" = "0.30.0"
 
 [env]
