@@ -67,6 +67,7 @@ jobs:
       contents: write
       pages: write
       id-token: write
+      attestations: write
     uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@08a08a1d4d53a492cd364e5214dd88de31c62ace # v2.3.0
     with:
       spoon_name: ProcessWatcher
