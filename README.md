@@ -1,5 +1,10 @@
 # ProcessWatcher Spoon
 
+> [!IMPORTANT]
+> [Hammerspoon 2](https://github.com/Hammerspoon/Hammerspoon2) has been released.
+> This Spoon is for Hammerspoon 1 and is no longer maintained.
+> Use [ProcessWatcher.spoon2](https://github.com/hugoh/ProcessWatcher.spoon2) instead.
+
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Hammerspoon Spoon](https://img.shields.io/badge/Hammerspoon-Spoon-FFA500.svg)](https://processwatcher-spoon.larve.net/)
 
